@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+header, main, footer, nav, aside, section, div  {
+    display: block;
+}
+.questions{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 30px;
+
+}
+.questionForm{
+    margin: 30px;
+    width: 300px;
+}
+.shift{
+    margin: 30px;
+}
